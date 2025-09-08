@@ -1,0 +1,64 @@
+{
+  "contractAddress": "0x184BE0911c8d0931782a21698098C4bC4265d6DB",
+  "deployer": "0xF7530896aBC3674a66E6193A0BACB3c8e0f78390",
+  "network": "Celo Mainnet",
+  "deploymentDate": "2025-08-05T10:15:37.241Z",
+  "gasSettings": {
+    "maxFeePerGas": "50.001 gwei",
+    "maxPriorityFeePerGas": "0.001 gwei"
+  },
+  "tokens": [
+    {
+      "name": "CELO",
+      "address": "0x471EcE3750Da237f93B8E339c536989b8978a438"
+    },
+    {
+      "name": "cUSD",
+      "address": "0x765DE816845861e75A25fCA122bb6898B8B1282a"
+    },
+    {
+      "name": "cEUR",
+      "address": "0xD8763CBa276a3738E6DE85b4b3bF5FDed6D6cA73"
+    },
+    {
+      "name": "cREAL",
+      "address": "0xe8537a3d056DA446677B9E9d6c5dB704EaAb4787"
+    },
+    {
+      "name": "eXOF",
+      "address": "0x73F93dcc49cB8A239e2032663e9475dd5ef29A08"
+    },
+    {
+      "name": "cKES",
+      "address": "0x456a3D042C0DbD3db53D5489e98dFb038553B0d0"
+    },
+    {
+      "name": "PUSO",
+      "address": "0x105d4A9306D2E55a71d2Eb95B81553AE1dC20d7B"
+    },
+    {
+      "name": "cCOP",
+      "address": "0x8A567e2aE79CA692Bd748aB832081C45de4041eA"
+    },
+    {
+      "name": "cGHS",
+      "address": "0xfAeA5F3404bbA20D3cc2f8C4B0A888F55a3c7313"
+    },
+    {
+      "name": "USDT",
+      "address": "0x48065fbBE25f71C9282ddf5e1cD6D6A887483D5e"
+    },
+    {
+      "name": "USDC",
+      "address": "0xcebA9300f2b948710d2653dD7B07f33A8B32118C"
+    },
+    {
+      "name": "USDGLO",
+      "address": "0x4F604735c1cF31399C6E711D5962b2B3E0225AD3"
+    },
+    {
+      "name": "cNGN",
+      "address": "0xE2702Bd97ee33c88c8f6f92DA3B733608aa76F71"
+    }
+  ]
+}

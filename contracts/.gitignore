@@ -1,0 +1,20 @@
+# Hardhat files
+cache/
+artifacts/
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Hardhat ignition
+ignition/deployments/
+transaction_logs.txt
+withdrawal_logs.txt
+minilend-deployment.json
+baseStables-deployment.json
+ministables-deployment.txt
+
+# Logs
+*.log
